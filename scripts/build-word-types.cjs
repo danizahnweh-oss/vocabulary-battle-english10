@@ -5,15 +5,15 @@ const root=require('node:path').resolve(__dirname,'..');
 const set=s=>new Set(s.split('|'));
 const exceptions={
  noun:set('self|in-crowd|the Pope|Spanish Armada|my fault|good luck|a while|guided tour|Welsh rarebit|public holiday|diner|running water|local news|the news|social media|the Welsh dragon|Welsh castle|early colonial history|junior high school|high school|secondary school|sixth grade|Year 6|drastic change|ethnic background|virtual reality|public transit|multinational company|civil disobedience|freelance work|fossil fuel|leak|parliamentary democracy|sanitation|glimpse|renewable energy|evil|global village|ethnicity|liquor|gentry|layer of'),
- adjective:set('environmental|residential|coastal|corporate|external|deputy|Tudor|out of focus|out of breath|hardest hit|densely populated|ethnically diverse|wooden|daily|abundant'),
- adverb:set('all by oneself|this way|the most|far away|this|that|a day|mostly|especially|underground|perhaps|definitely|in power|next door|back then|more and more|last night|not even|overboard|on board|tonight|at one’s own risk|however|quite|therefore|off|normally|particularly|worldwide|vastly|uptown|in return|on foot|approximately|primarily|utterly|in … terms|immediately|solely|abroad|overall|overseas|virtually|in times of trouble|in the 16th century|in the Elizabethan Age|in the Victorian Age|under Spanish rule|during the reign of Queen Victoria'),
+ adjective:set('extracurricular|proportional|environmental|residential|coastal|corporate|external|deputy|Tudor|out of focus|out of breath|hardest hit|densely populated|ethnically diverse|wooden|daily|abundant'),
+ adverb:set('on remand|afterwards|alike|barely|disproportionately|predominantly|accidentally|by default|apart|all by oneself|this way|the most|far away|this|that|a day|mostly|especially|underground|perhaps|definitely|in power|next door|back then|more and more|last night|not even|overboard|on board|tonight|at one’s own risk|however|quite|therefore|off|normally|particularly|worldwide|vastly|uptown|in return|on foot|approximately|primarily|utterly|in … terms|immediately|solely|abroad|overall|overseas|virtually|in times of trouble|in the 16th century|in the Elizabethan Age|in the Victorian Age|under Spanish rule|during the reign of Queen Victoria'),
  pronoun:set('themselves|anything|they|so'),
- preposition:set('in sb’s shoes|according to|since|for|above|within|on the brink of|among|apart from|by|in comparison with/to|in close proximity|prior to|beyond|for fear of'),
+ preposition:set('as for …|upon|in sb’s shoes|according to|since|for|above|within|on the brink of|among|apart from|by|in comparison with/to|in close proximity|prior to|beyond|for fear of'),
  conjunction:set('as long as|either … or …|as|as if|even though|once'),
  determiner:set('some|such|little'),
  numeral:set('fifteen'),
  phrase:set('I don’t care|I don’t mind|What’s going on?|What’s wrong?|Cheers!|what for'),
- verb:set('could|take to the streets|be a driver')
+ verb:set('shall|could|take to the streets|be a driver')
 };
 function base(en){return en.replace(/\s*\([^)]*\)/g,'').trim();}
 function classify(w){
@@ -30,7 +30,7 @@ function classify(w){
 const result={},report=[];
 for(const grade of [7,10,11]){
  const context=vm.createContext({});
- for(const file of grade===7?['7/vocabulary-additions.js','7/vocabulary.js']:[`${grade}/vocabulary.js`])vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),context);
+ for(const file of grade===11?['11/vocabulary.js']:[`${grade}/vocabulary-additions.js`,`${grade}/vocabulary.js`])vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),context);
  const words=vm.runInContext('JSON.parse(JSON.stringify(VOCAB))',context);
  result[grade]={};
  for(const w of words){const pos=classify(w);const senses=w.de.split(';').map(s=>s.trim());

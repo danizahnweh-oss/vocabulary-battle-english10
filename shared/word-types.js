@@ -4238,6 +4238,962 @@ const WORD_TYPES={
   "aggression-23": [
    "noun",
    "Randalierer / Randaliererin"
+  ],
+  "u1texts-0": [
+   "noun",
+   "Kampagne; Aktion"
+  ],
+  "u1texts-1": [
+   "adjective",
+   "unparteiisch; unvoreingenommen"
+  ],
+  "u1texts-2": [
+   "noun",
+   "Krise"
+  ],
+  "u1texts-3": [
+   "verb",
+   "sich abzeichnen"
+  ],
+  "u1texts-4": [
+   "noun",
+   "Essstörung"
+  ],
+  "u1texts-5": [
+   "noun",
+   "Rückstand"
+  ],
+  "u1texts-6": [
+   "adjective",
+   "lächerlich"
+  ],
+  "u1texts-7": [
+   "verb",
+   "treffen"
+  ],
+  "u1texts-8": [
+   "noun",
+   "Aussetzung; Ausgesetztsein"
+  ],
+  "u1texts-9": [
+   "noun",
+   "Gefahr; Risiko"
+  ],
+  "u1texts-10": [
+   "noun",
+   "Sonnenkollektor"
+  ],
+  "u1texts-11": [
+   "noun",
+   "Windturbine"
+  ],
+  "u1texts-12": [
+   "verb",
+   "reformieren"
+  ],
+  "u1texts-13": [
+   "noun",
+   "Hochschulabsolvent / Hochschulabsolventin"
+  ],
+  "u1texts-14": [
+   "verb",
+   "die Stimme abgeben"
+  ],
+  "u1texts-15": [
+   "verb",
+   "verurteilen"
+  ],
+  "u1texts-16": [
+   "adverb",
+   "in Untersuchungshaft"
+  ],
+  "u1texts-17": [
+   "verb",
+   "veranlassen; auffordern"
+  ],
+  "u1texts-18": [
+   "noun",
+   "Aussage; These"
+  ],
+  "u1texts-19": [
+   "noun",
+   "Botschafter / Botschafterin"
+  ],
+  "u1texts-20": [
+   "verb",
+   "eintreten für; unterstützen; verfechten"
+  ],
+  "u1texts-21": [
+   "verb",
+   "abrunden; ergänzen"
+  ],
+  "u1texts-22": [
+   "noun",
+   "Gemeinderat / Gemeinderätin; Stadtrat / Stadträtin"
+  ],
+  "u1texts-23": [
+   "verb",
+   "faszinieren; begeistern"
+  ],
+  "u1texts-24": [
+   "noun",
+   "Beratung; Besprechung"
+  ],
+  "u1texts-25": [
+   "verb",
+   "ausstellen"
+  ],
+  "u1media-0": [
+   "adjective",
+   "zweisprachig"
+  ],
+  "u1media-1": [
+   "noun",
+   "Abkürzung"
+  ],
+  "u1media-2": [
+   "noun",
+   "Wortart; Wortklasse"
+  ],
+  "u1media-3": [
+   "verb",
+   "die Gegenprobe machen; vergleichend überprüfen"
+  ],
+  "u1media-4": [
+   "adverb",
+   "danach; hinterher"
+  ],
+  "u1media-5": [
+   "verb",
+   "aussprechen"
+  ],
+  "u1media-6": [
+   "noun",
+   "Redewendung; besondere Ausdrucksweise"
+  ],
+  "u1media-7": [
+   "noun",
+   "Schottisch (Dialekt)"
+  ],
+  "u1media-8": [
+   "noun",
+   "Etymologie"
+  ],
+  "u1media-9": [
+   "noun",
+   "Synonymwörterbuch"
+  ],
+  "u1media-10": [
+   "verb",
+   "tippen"
+  ],
+  "u1media-11": [
+   "noun",
+   "Anführungszeichen"
+  ],
+  "u1task-0": [
+   "verb",
+   "kontaktieren; in Verbindung treten (mit)"
+  ],
+  "u1task-1": [
+   "noun",
+   "Partnerschaft"
+  ],
+  "u1task-2": [
+   "verb",
+   "lösen; klären"
+  ],
+  "u1task-3": [
+   "noun",
+   "Urheberrecht; Copyright"
+  ],
+  "u1task-4": [
+   "adjective",
+   "außerhalb des Lehrplans"
+  ],
+  "u1task-5": [
+   "verb",
+   "verteilen; aufteilen"
+  ],
+  "u1task-6": [
+   "noun",
+   "Arbeitspensum"
+  ],
+  "u1task-7": [
+   "noun",
+   "Illustrationen; Bebilderung"
+  ],
+  "u1task-8": [
+   "noun",
+   "Korrespondenz; Schriftwechsel"
+  ],
+  "u1task-9": [
+   "verb",
+   "einen (Abgabe-)Termin einhalten"
+  ],
+  "u1task-10": [
+   "verb",
+   "einen (Abgabe-)Termin verpassen"
+  ],
+  "u1task-11": [
+   "noun",
+   "Management; Verwaltung"
+  ],
+  "u1d-0": [
+   "noun",
+   "Vorzeigeprojekt"
+  ],
+  "u1d-1": [
+   "verb",
+   "(am Leben) erhalten"
+  ],
+  "u1d-2": [
+   "noun",
+   "Sortiment; Palette"
+  ],
+  "u1d-3": [
+   "noun",
+   "Stiftung; Gründung"
+  ],
+  "u1d-4": [
+   "noun",
+   "Strategie"
+  ],
+  "u1d-5": [
+   "noun",
+   "Hektar"
+  ],
+  "u1d-6": [
+   "adjective",
+   "schottisch"
+  ],
+  "u1d-7": [
+   "noun",
+   "Rate; Quote"
+  ],
+  "u1d-8": [
+   "noun",
+   "Unternehmen; Firma"
+  ],
+  "u1d-9": [
+   "noun",
+   "Vorschlag; Entwurf; Gesetzesvorlage"
+  ],
+  "u1d-10": [
+   "noun",
+   "Befragte / Befragter; Interviewte / Interviewter"
+  ],
+  "u1e-0": [
+   "noun",
+   "kleiner Bauernhof"
+  ],
+  "u1e-1": [
+   "noun",
+   "Getreide; Anbaupflanze; Feldfrucht"
+  ],
+  "u1e-2": [
+   "noun",
+   "Pflug"
+  ],
+  "u1e-3": [
+   "verb",
+   "schätzen; anerkennen; würdigen"
+  ],
+  "u1e-4": [
+   "adverb",
+   "als Gegenleistung"
+  ],
+  "u1e-5": [
+   "noun",
+   "Mantel; Umhang"
+  ],
+  "u1e-6": [
+   "noun",
+   "Salz"
+  ],
+  "u1e-7": [
+   "verb",
+   "heilen"
+  ],
+  "u1e-8": [
+   "noun",
+   "Fleck; Stelle"
+  ],
+  "u1e-9": [
+   "verb",
+   "sich vorbeugen; sich beugen über"
+  ],
+  "u1e-10": [
+   "noun",
+   "Kiste; Truhe"
+  ],
+  "u1e-11": [
+   "noun",
+   "Leder"
+  ],
+  "u1e-12": [
+   "verb",
+   "summen; brummen"
+  ],
+  "u1e-13": [
+   "noun",
+   "Melodie; Ton"
+  ],
+  "u1e-14": [
+   "verb",
+   "glitzern"
+  ],
+  "u1e-15": [
+   "verb",
+   "sich spannen; (sich) anspannen"
+  ],
+  "u1e-16": [
+   "adjective",
+   "wütend"
+  ],
+  "u1e-17": [
+   "verb",
+   "sich aufbäumen; sich aufrichten"
+  ],
+  "u1e-18": [
+   "verb",
+   "zischen; fauchen"
+  ],
+  "u1e-19": [
+   "verb",
+   "sich zurücklehnen"
+  ],
+  "u1e-20": [
+   "verb",
+   "brüllen; dröhnen"
+  ],
+  "u1e-21": [
+   "noun",
+   "Ufer"
+  ],
+  "u1e-22": [
+   "noun",
+   "Stall"
+  ],
+  "u1e-23": [
+   "verb",
+   "säen"
+  ],
+  "u1e-24": [
+   "preposition",
+   "was … betrifft"
+  ],
+  "u1e-25": [
+   "adjective",
+   "liebevoll; zärtlich"
+  ],
+  "focus2-0": [
+   "noun",
+   "Verteilung; Aufteilung"
+  ],
+  "focus2-1": [
+   "noun",
+   "Rückgang; Abnahme; Niedergang"
+  ],
+  "focus2-2": [
+   "noun",
+   "Dichter / Dichterin"
+  ],
+  "focus2-3": [
+   "noun",
+   "Strophe"
+  ],
+  "focus2-4": [
+   "noun",
+   "Poesie; Dichtkunst"
+  ],
+  "focus2-5": [
+   "noun",
+   "Zählung; Volkszählung"
+  ],
+  "focus2-6": [
+   "noun",
+   "Kraft; Macht"
+  ],
+  "focus2-7": [
+   "noun",
+   "Friedhof"
+  ],
+  "focus2-8": [
+   "noun",
+   "Frauenrechtlerin"
+  ],
+  "focus2-9": [
+   "noun",
+   "Schiene; Geländer"
+  ],
+  "focus2-10": [
+   "noun",
+   "Dezentralisierung; Delegierung"
+  ],
+  "focus2-11": [
+   "adjective",
+   "Verhältnis-; Anteils-"
+  ],
+  "focus2-12": [
+   "noun",
+   "Wahlsystem"
+  ],
+  "focus2-13": [
+   "noun",
+   "Finanzausschuss"
+  ],
+  "focus2-14": [
+   "noun",
+   "Verlust"
+  ],
+  "politics-0": [
+   "noun",
+   "Verfassung"
+  ],
+  "politics-1": [
+   "noun",
+   "Verfassungszusatz"
+  ],
+  "politics-2": [
+   "verb",
+   "vorschlagen"
+  ],
+  "politics-3": [
+   "verb",
+   "vorlegen"
+  ],
+  "politics-4": [
+   "noun",
+   "Gesetzentwurf; Gesetzesvorlage"
+  ],
+  "politics-5": [
+   "verb",
+   "verabschieden"
+  ],
+  "politics-6": [
+   "verb",
+   "ablehnen"
+  ],
+  "politics-7": [
+   "verb",
+   "ein Veto einlegen gegen einen Gesetzentwurf"
+  ],
+  "politics-8": [
+   "verb",
+   "einführen"
+  ],
+  "politics-9": [
+   "verb",
+   "sich zur Wahl stellen"
+  ],
+  "politics-10": [
+   "verb",
+   "kandidieren (für)"
+  ],
+  "politics-11": [
+   "noun",
+   "Mehrheitswahlsystem"
+  ],
+  "politics-12": [
+   "noun",
+   "Wahlrecht; Stimmrecht"
+  ],
+  "politics-13": [
+   "noun",
+   "Wahl"
+  ],
+  "politics-14": [
+   "noun",
+   "Einheitsstaat"
+  ],
+  "politics-15": [
+   "noun",
+   "Landkreis"
+  ],
+  "politics-16": [
+   "noun",
+   "Besteuerung"
+  ],
+  "politics-17": [
+   "noun",
+   "Schulbehörde"
+  ],
+  "politics-18": [
+   "noun",
+   "Innenpolitik"
+  ],
+  "politics-19": [
+   "noun",
+   "Außenpolitik"
+  ],
+  "politics-20": [
+   "noun",
+   "Außenminister / Außenministerin"
+  ],
+  "politics-21": [
+   "noun",
+   "Gegner / Gegnerin"
+  ],
+  "politics-22": [
+   "verb",
+   "verhandeln"
+  ],
+  "politics-23": [
+   "noun",
+   "Verhältniswahlrecht"
+  ],
+  "politics-24": [
+   "noun",
+   "Kandidat / Kandidatin"
+  ],
+  "politics-25": [
+   "noun",
+   "Bürgermeister / Bürgermeisterin"
+  ],
+  "politics-26": [
+   "noun",
+   "Volksentscheid; Referendum"
+  ],
+  "politics-27": [
+   "noun",
+   "Vertrag; Abkommen"
+  ],
+  "ac2-0": [
+   "noun",
+   "traditionelle Musik"
+  ],
+  "ac2-1": [
+   "noun",
+   "Arrangement; Orchestrierung"
+  ],
+  "ac2-2": [
+   "verb",
+   "einfügen; aufnehmen"
+  ],
+  "ac2-3": [
+   "adjective",
+   "orientalisch"
+  ],
+  "ac2-4": [
+   "adjective",
+   "lateinamerikanisch"
+  ],
+  "ac2-5": [
+   "adjective",
+   "bedeutend; beachtlich"
+  ],
+  "ac2-6": [
+   "adverb",
+   "gleichermaßen; ähnlich"
+  ],
+  "ac2-7": [
+   "verb",
+   "gewillt sein, etw. zu tun; bereit sein, etw. zu tun"
+  ],
+  "ac2-8": [
+   "noun",
+   "Geige"
+  ],
+  "ac2-9": [
+   "preposition",
+   "auf"
+  ],
+  "ac2-10": [
+   "noun",
+   "Stumpf; Strunk"
+  ],
+  "ac2-11": [
+   "noun",
+   "Sünde"
+  ],
+  "ac2-12": [
+   "noun",
+   "Bogen"
+  ],
+  "ac2-13": [
+   "noun",
+   "Fingerspitze"
+  ],
+  "ac2-14": [
+   "noun",
+   "Saite"
+  ],
+  "ac2-15": [
+   "noun",
+   "Zischen; Rauschen"
+  ],
+  "ac2-16": [
+   "verb",
+   "beugen; verbeugen"
+  ],
+  "ac2-17": [
+   "verb",
+   "schlagen; besiegen"
+  ],
+  "focus3-0": [
+   "noun",
+   "Zuckerrohr"
+  ],
+  "focus3-1": [
+   "verb",
+   "florieren; gedeihen; blühen"
+  ],
+  "focus3-2": [
+   "verb",
+   "versklaven"
+  ],
+  "focus3-3": [
+   "verb",
+   "fragen; hinterfragen; in Frage stellen"
+  ],
+  "focus3-4": [
+   "noun",
+   "Theorie"
+  ],
+  "focus3-5": [
+   "adjective",
+   "unterlegen; minderwertig"
+  ],
+  "focus3-6": [
+   "noun",
+   "Angriff; Überfall"
+  ],
+  "focus3-7": [
+   "noun",
+   "Ladung; Fracht"
+  ],
+  "focus3-8": [
+   "noun",
+   "Überfahrt; Passage"
+  ],
+  "focus3-9": [
+   "noun",
+   "Berechnung; Kalkulation"
+  ],
+  "focus3-10": [
+   "adjective",
+   "richtig; ordentlich; angemessen"
+  ],
+  "focus3-11": [
+   "noun",
+   "Prügel"
+  ],
+  "focus3-12": [
+   "noun",
+   "Fahrt; Reise"
+  ],
+  "focus3-13": [
+   "noun",
+   "Bedarf; Nachfrage"
+  ],
+  "focus3-14": [
+   "verb",
+   "verbannen; verbieten; ausschließen"
+  ],
+  "focus3-15": [
+   "noun",
+   "Erzählung"
+  ],
+  "focus3-16": [
+   "noun",
+   "Brandmal; Brandzeichen"
+  ],
+  "focus3-17": [
+   "noun",
+   "Initiale; Anfangsbuchstabe"
+  ],
+  "focus3-18": [
+   "verb",
+   "tragen; ertragen"
+  ],
+  "focus3-19": [
+   "adverb",
+   "kaum"
+  ],
+  "focus3-20": [
+   "verb",
+   "hängen an"
+  ],
+  "focus3-21": [
+   "noun",
+   "Maismehl"
+  ],
+  "focus3-22": [
+   "noun",
+   "Morgendämmerung; Morgengrauen"
+  ],
+  "focus3-23": [
+   "noun",
+   "Abenddämmerung; Sonnenuntergang"
+  ],
+  "focus3-24": [
+   "verb",
+   "verarbeiten; aufbereiten"
+  ],
+  "focus3-25": [
+   "verb",
+   "sich um jdn. / etw. kümmern"
+  ],
+  "focus3-26": [
+   "verb",
+   "kochen; sieden"
+  ],
+  "focus3-27": [
+   "adjective",
+   "klebrig"
+  ],
+  "focus3-28": [
+   "noun",
+   "Aufseher / Aufseherin; Vorarbeiter / Vorarbeiterin"
+  ],
+  "focus3-29": [
+   "noun",
+   "Peitsche"
+  ],
+  "focus3-30": [
+   "noun",
+   "Schlagstock; Keule; Knüppel"
+  ],
+  "focus3-31": [
+   "noun",
+   "Schürhaken"
+  ],
+  "focus3-32": [
+   "noun",
+   "Quäker / Quäkerin (Mitglied einer bestimmten christlichen Glaubensgemeinschaft)"
+  ],
+  "focus3-33": [
+   "verb",
+   "predigen"
+  ],
+  "focus3-34": [
+   "noun",
+   "Herangehensweise; Vorgehensweise; Ansatz; Annäherung"
+  ],
+  "focus3-35": [
+   "noun",
+   "Gleichberechtigung"
+  ],
+  "focus3-36": [
+   "noun",
+   "Schulhof; Pausenhof; Spielplatz"
+  ],
+  "focus3-37": [
+   "noun",
+   "Abspaltung; Sezession"
+  ],
+  "focus3-38": [
+   "verb",
+   "(sich) zurückziehen"
+  ],
+  "focus3-39": [
+   "verb",
+   "sich abtrennen; sich abspalten"
+  ],
+  "focus3-40": [
+   "noun",
+   "Rivale / Rivalin; Konkurrent / Konkurrentin"
+  ],
+  "focus3-41": [
+   "verb",
+   "vergewaltigen"
+  ],
+  "focus3-42": [
+   "verb",
+   "durchsetzen"
+  ],
+  "focus3-43": [
+   "verb",
+   "sollen"
+  ],
+  "focus3-44": [
+   "noun",
+   "Potenzial"
+  ],
+  "focus3-45": [
+   "noun",
+   "Knie"
+  ],
+  "focus3-46": [
+   "noun",
+   "Absicht; Intention"
+  ],
+  "slavery-0": [
+   "verb",
+   "etw. in Zahlung geben"
+  ],
+  "slavery-1": [
+   "verb",
+   "anhäufen"
+  ],
+  "slavery-2": [
+   "noun",
+   "Auktion; Versteigerung"
+  ],
+  "slavery-3": [
+   "adjective",
+   "unmenschlich"
+  ],
+  "slavery-4": [
+   "noun",
+   "Gräueltaten"
+  ],
+  "slavery-5": [
+   "verb",
+   "(mit Ketten) fesseln"
+  ],
+  "slavery-6": [
+   "adjective",
+   "überlegen; höherwertig"
+  ],
+  "slavery-7": [
+   "noun",
+   "Gegner / Gegnerin der Sklaverei; Abolitionist / Abolitionistin"
+  ],
+  "slavery-8": [
+   "noun",
+   "Aufstand; Erhebung"
+  ],
+  "slavery-9": [
+   "adjective",
+   "flüchtig"
+  ],
+  "slavery-10": [
+   "verb",
+   "(Sklaven) freilassen"
+  ],
+  "slavery-11": [
+   "noun",
+   "freigelassener Sklave / freigelassene Sklavin"
+  ],
+  "u2intro-0": [
+   "noun",
+   "Denkmal; Gedenkstätte; Denkschrift"
+  ],
+  "u2intro-1": [
+   "adjective",
+   "lateinamerikanisch"
+  ],
+  "u2intro-2": [
+   "verb",
+   "messen; abmessen"
+  ],
+  "u2intro-3": [
+   "noun",
+   "Wahrscheinlichkeit"
+  ],
+  "u2intro-4": [
+   "adjective",
+   "zufällig; wahllos"
+  ],
+  "u2intro-5": [
+   "noun",
+   "Zusammensetzung"
+  ],
+  "u2intro-6": [
+   "noun",
+   "Empfindsamkeit; Sensibilität"
+  ],
+  "u2intro-7": [
+   "verb",
+   "prägen (einen Begriff / eine Münze)"
+  ],
+  "u2intro-8": [
+   "verb",
+   "unterscheiden"
+  ],
+  "u2intro-9": [
+   "noun",
+   "Ergebnis"
+  ],
+  "u2intro-10": [
+   "noun",
+   "Auswirkung"
+  ],
+  "minorities-0": [
+   "noun",
+   "Justizsystem"
+  ],
+  "minorities-1": [
+   "adverb",
+   "unverhältnismäßig"
+  ],
+  "minorities-2": [
+   "noun",
+   "Diskriminierung"
+  ],
+  "u2a-0": [
+   "adjective",
+   "fiktiv; erfunden; erdichtet"
+  ],
+  "u2a-1": [
+   "adverb",
+   "überwiegend"
+  ],
+  "u2a-2": [
+   "adjective",
+   "vornehm; piekfein"
+  ],
+  "u2a-3": [
+   "adverb",
+   "versehentlich; aus Versehen"
+  ],
+  "u2a-4": [
+   "verb",
+   "schlüpfen; gleiten (lassen)"
+  ],
+  "u2a-5": [
+   "adjective",
+   "ironisch"
+  ],
+  "u2a-6": [
+   "adverb",
+   "automatisch; standardmäßig; voreingestellt"
+  ],
+  "u2a-7": [
+   "adjective",
+   "vertraut; bekannt"
+  ],
+  "u2a-8": [
+   "verb",
+   "kichern; lachen"
+  ],
+  "u2a-9": [
+   "verb",
+   "schwören"
+  ],
+  "u2a-10": [
+   "noun",
+   "Seife"
+  ],
+  "u2a-11": [
+   "noun",
+   "Puder; Pulver"
+  ],
+  "u2a-12": [
+   "verb",
+   "ungepflegt aussehen"
+  ],
+  "u2a-13": [
+   "noun",
+   "Krebs (Krankheit)"
+  ],
+  "u2a-14": [
+   "adjective",
+   "verdammt"
+  ],
+  "u2a-15": [
+   "verb",
+   "brüllen; laut schreien"
+  ],
+  "u2a-16": [
+   "adverb",
+   "auseinander; getrennt"
+  ],
+  "u2a-17": [
+   "verb",
+   "murmeln; nuscheln"
   ]
  },
  "11": {

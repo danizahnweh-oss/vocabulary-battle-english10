@@ -1,4 +1,4 @@
-/* Vocabulary transcribed from the two supplied pages. German meanings in
+/* Vocabulary transcribed from the two supplied pages, plus 10/vocabulary-additions.js (pp. 166–175). German meanings in
    the History words box are supplemented where the source has no translation. */
 const GROUPS = {
   cultures: 'Across cultures', scotland: 'Scottish history',
@@ -136,10 +136,38 @@ const EN_ALIASES = {
 };
 
 for(const word of VOCAB)word.enAliases=EN_ALIASES[word.id]||[];
+Object.assign(GROUPS,ADDITIONAL_GROUPS);
+{
+ const canonicalKey=value=>value.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+ const wordByEnglish=new Map(VOCAB.map(w=>[canonicalKey(w.en),w]));
+ const nextId={};
+ for(const added of ADDITIONAL_VOCAB){
+  const key=canonicalKey(added.en),existing=wordByEnglish.get(key);
+  // Repeated headwords keep their first entry and gain the extra meanings as accepted answers.
+  if(existing){existing.enAliases=[...new Set([...existing.enAliases,...added.enAliases])];existing.aliases=[...new Set([...existing.aliases,...added.aliases,...added.de.split(';').map(s=>s.trim())])];continue;}
+  const index=nextId[added.group]||0;nextId[added.group]=index+1;
+  const word={...added,enAliases:[...added.enAliases],aliases:[...added.aliases],id:`${added.group}-${index}`};VOCAB.push(word);wordByEnglish.set(key,word);
+ }
+ for(const word of VOCAB){
+  if(!word.group.match(/^(u1|u2|focus|politics|ac2|slavery|minorities)/))continue;
+  // Accept printed abbreviations as well as their full English forms.
+  const base=word.en.replace(/\s*\([^)]*\)/g,'').replace(/\s+/g,' ').trim();
+  if(base!==word.en){word.enAliases.push(base);word.puzzleEn=base;}
+  if(/\bsb\b/.test(base))word.enAliases.push(base.replace(/\bsb\b/g,'somebody'),base.replace(/\bsb\b/g,'someone'));
+  if(/\bsth\b/.test(base))word.enAliases.push(base.replace(/\bsth\b/g,'something'));
+  if(/one[’']s/.test(base))word.enAliases.push(base.replace(/one[’']s/g,'your'),base.replace(/one[’']s/g,"one's"));
+  word.enAliases=[...new Set(word.enAliases)];
+ }
+}
 const GRADE=10;
-const VOCAB_NOTE='German meanings have been added to the “History words” vocabulary set.';
+const VOCAB_NOTE='German meanings have been added to the “History words” set and to a few word-bank entries.';
 const MISSIONS=[
  {id:'cultures',title:'Across cultures',sub:'Same same but different?',icon:'🌍',groups:['cultures']},
  {id:'scotland',title:'Scottish history',sub:'From “bravery” to “enlightenment”',icon:'🏰',groups:['scotland']},
- {id:'history',title:'History words',sub:'Time, relations, development, systems & aggression',icon:'⏳',groups:['time','relations','development','systems','aggression']}
+ {id:'history',title:'History words',sub:'Time, relations, development, systems & aggression',icon:'⏳',groups:['time','relations','development','systems','aggression']},
+ {id:'unit1',title:'Unit 1',sub:'Texts, media competence, unit task, Texts D & E',icon:'📰',groups:['u1texts','u1media','u1task','u1d','u1e']},
+ {id:'focus2',title:'Focus 2 · Scottish identity',sub:'Poetry, devolution & politics',icon:'🗳️',groups:['focus2','politics']},
+ {id:'ac2',title:'Across cultures 2',sub:'Folk and folk-inspired music',icon:'🎻',groups:['ac2']},
+ {id:'focus3',title:'Focus 3 · Slavery and the Civil War',sub:'Slave trade, living conditions & resistance',icon:'⛓️',groups:['focus3','slavery']},
+ {id:'unit2',title:'Unit 2 · Black in America',sub:'Introduction, minorities & Texts A',icon:'🇺🇸',groups:['u2intro','minorities','u2a']}
 ];

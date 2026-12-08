@@ -109,6 +109,7 @@ const DISTRACTOR_BACKUPS={
  conjunction:[['although','obwohl'],['unless','wenn nicht; es sei denn'],['because','weil'],['while','während']],
  numeral:[['three','drei'],['seven','sieben'],['twelve','zwölf'],['twenty','zwanzig']],
  determiner:[['every','jeder; jede; jedes'],['many','viele'],['enough','genug'],['no','kein; keine']],
+ preposition:[['behind','hinter'],['without','ohne'],['between','zwischen'],['towards','in Richtung']],
  pronoun:[['everyone','jeder; alle'],['herself','sich selbst (weiblich)'],['nothing','nichts'],['someone','jemand']]
 };
 function wordType(word){return word.pos||WORD_TYPES[GRADE][word.id]?.[0];}

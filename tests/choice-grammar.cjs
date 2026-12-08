@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const root=require('node:path').resolve(__dirname,'..');
 for(const grade of [7,10,11]){
  const context=vm.createContext({document:{querySelector:()=>null}});
- for(const file of [...(grade===7?['7/vocabulary-additions.js','7/vocabulary.js']:[`${grade}/vocabulary.js`]),'shared/word-types.js'])vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),context);
+ for(const file of [...(grade===11?['11/vocabulary.js']:[`${grade}/vocabulary-additions.js`,`${grade}/vocabulary.js`]),'shared/word-types.js'])vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),context);
  const source=fs.readFileSync(root+'/shared/app.js','utf8');
  vm.runInContext(source.slice(0,source.indexOf('let setup'))+'\n'+source.slice(source.indexOf('function wordInGroups'),source.indexOf('function selectedWords'))+'\n'+source.slice(source.indexOf('const DISTRACTOR_BACKUPS'),source.indexOf('function puzzleAnswer')),context);
  const result=vm.runInContext(`(()=>{

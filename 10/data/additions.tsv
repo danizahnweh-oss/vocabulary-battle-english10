@@ -1,0 +1,247 @@
+# group\tEnglish\tGerman\tEnglish aliases (;)\tGerman aliases (;)\tflag (+ = German meaning supplemented)
+# Unit 1, pp. 166–169
+u1texts	campaign	Kampagne; Aktion
+u1texts	impartial	unparteiisch; unvoreingenommen
+u1texts	crisis	Krise
+u1texts	to loom	sich abzeichnen
+u1texts	eating disorder	Essstörung
+u1texts	backlog	Rückstand
+u1texts	ridiculous	lächerlich
+u1texts	to strike	treffen
+u1texts	exposure	Aussetzung; Ausgesetztsein
+u1texts	hazard	Gefahr; Risiko
+u1texts	solar panel	Sonnenkollektor
+u1texts	wind turbine	Windturbine
+u1texts	to reform	reformieren
+u1texts	graduate	Hochschulabsolvent / Hochschulabsolventin
+u1texts	to cast one’s vote	die Stimme abgeben
+u1texts	to convict	verurteilen
+u1texts	on remand	in Untersuchungshaft
+u1texts	to prompt	veranlassen; auffordern
+u1texts	proposition	Aussage; These
+u1texts	ambassador	Botschafter / Botschafterin
+u1texts	to champion	eintreten für; unterstützen; verfechten
+u1texts	to complement	abrunden; ergänzen
+u1texts	councillor	Gemeinderat / Gemeinderätin; Stadtrat / Stadträtin
+u1texts	to engage	faszinieren; begeistern
+u1texts	consultation	Beratung; Besprechung
+u1texts	to showcase	ausstellen
+u1media	bilingual	zweisprachig
+u1media	abbreviation	Abkürzung
+u1media	part of speech	Wortart; Wortklasse
+u1media	to cross-check	die Gegenprobe machen; vergleichend überprüfen
+u1media	afterwards	danach; hinterher
+u1media	to pronounce	aussprechen
+u1media	idiom	Redewendung; besondere Ausdrucksweise
+u1media	Scots	Schottisch (Dialekt)
+u1media	etymology	Etymologie
+u1media	thesaurus	Synonymwörterbuch
+u1media	to type	tippen
+u1media	inverted comma	Anführungszeichen
+u1task	to get in touch (with)	kontaktieren; in Verbindung treten (mit)
+u1task	partnership	Partnerschaft
+u1task	to resolve	lösen; klären
+u1task	copyright	Urheberrecht; Copyright
+u1task	extracurricular	außerhalb des Lehrplans
+u1task	to distribute	verteilen; aufteilen
+u1task	workload	Arbeitspensum
+u1task	artwork	Illustrationen; Bebilderung
+u1task	correspondence	Korrespondenz; Schriftwechsel
+u1task	to meet a deadline	einen (Abgabe-)Termin einhalten		einen Termin einhalten; einen Abgabetermin einhalten
+u1task	to miss a deadline	einen (Abgabe-)Termin verpassen		einen Termin verpassen; einen Abgabetermin verpassen
+u1task	management	Management; Verwaltung
+u1d	flagship project	Vorzeigeprojekt
+u1d	to sustain	(am Leben) erhalten
+u1d	range	Sortiment; Palette
+u1d	foundation	Stiftung; Gründung
+u1d	strategy	Strategie
+u1d	hectare	Hektar
+u1d	Caledonian	schottisch
+u1d	rate	Rate; Quote
+u1d	enterprise	Unternehmen; Firma
+u1d	proposal	Vorschlag; Entwurf; Gesetzesvorlage
+u1d	interviewee	Befragte / Befragter; Interviewte / Interviewter
+u1e	croft	kleiner Bauernhof
+u1e	crop	Getreide; Anbaupflanze; Feldfrucht
+u1e	plough	Pflug
+u1e	to appreciate	schätzen; anerkennen; würdigen
+u1e	in return	als Gegenleistung
+u1e	cloak	Mantel; Umhang
+u1e	salt	Salz
+u1e	to heal	heilen
+u1e	patch	Fleck; Stelle
+u1e	to bend over	sich vorbeugen; sich beugen über
+u1e	chest	Kiste; Truhe
+u1e	leather	Leder
+u1e	to hum	summen; brummen
+u1e	tune	Melodie; Ton
+u1e	to glisten	glitzern
+u1e	to tense	sich spannen; (sich) anspannen
+u1e	furious	wütend
+u1e	to rear up	sich aufbäumen; sich aufrichten
+u1e	to hiss	zischen; fauchen
+u1e	to lean back	sich zurücklehnen
+u1e	to roar	brüllen; dröhnen
+u1e	bank	Ufer
+u1e	stable	Stall
+u1e	to sow	säen
+u1e	as for …	was … betrifft	as for
+u1e	affectionate	liebevoll; zärtlich
+# Focus 2, pp. 169–171
+focus2	distribution	Verteilung; Aufteilung
+focus2	decline	Rückgang; Abnahme; Niedergang
+focus2	poet	Dichter / Dichterin
+focus2	stanza	Strophe
+focus2	poetry	Poesie; Dichtkunst
+focus2	census	Zählung; Volkszählung
+focus2	force	Kraft; Macht
+focus2	graveyard	Friedhof
+focus2	suffragette	Frauenrechtlerin
+focus2	rail	Schiene; Geländer
+focus2	devolution	Dezentralisierung; Delegierung
+focus2	proportional	Verhältnis-; Anteils-
+focus2	electoral system	Wahlsystem
+focus2	fiscal commission	Finanzausschuss
+focus2	loss	Verlust
+# Politics word box, p. 170 (printed glosses; + = German added)
+politics	constitution	Verfassung
+politics	amendment	Verfassungszusatz
+politics	to propose	vorschlagen
+politics	to submit	vorlegen
+politics	bill	Gesetzentwurf; Gesetzesvorlage
+politics	to pass	verabschieden
+politics	to oppose / to reject	ablehnen
+politics	to veto a bill	ein Veto einlegen gegen einen Gesetzentwurf	veto
+politics	to implement	einführen
+politics	to stand for election (BE)	sich zur Wahl stellen	stand for election
+politics	to run for president (AE)	kandidieren (für)	run for president; run for presidency; to run for presidency	kandidieren; für das Präsidentenamt kandidieren
+politics	first-past-the-post system	Mehrheitswahlsystem
+politics	suffrage	Wahlrecht; Stimmrecht
+politics	ballot	Wahl		Abstimmung
+politics	unitary state	Einheitsstaat
+politics	county	Landkreis
+politics	taxation	Besteuerung
+politics	board of education	Schulbehörde
+politics	interior affairs / home affairs	Innenpolitik
+politics	foreign affairs	Außenpolitik
+politics	foreign secretary (BE) / secretary of state (AE)	Außenminister / Außenministerin	foreign secretary; secretary of state
+politics	opponent	Gegner / Gegnerin
+politics	to negotiate	verhandeln
+politics	proportional representation	Verhältniswahlrecht				+
+politics	candidate	Kandidat / Kandidatin				+
+politics	mayor	Bürgermeister / Bürgermeisterin				+
+politics	referendum	Volksentscheid; Referendum				+
+politics	treaty	Vertrag; Abkommen				+
+# Across cultures 2, p. 171
+ac2	folk music	traditionelle Musik		Volksmusik
+ac2	arrangement	Arrangement; Orchestrierung
+ac2	to incorporate	einfügen; aufnehmen
+ac2	Oriental	orientalisch
+ac2	Latino	lateinamerikanisch
+ac2	notable	bedeutend; beachtlich
+ac2	alike	gleichermaßen; ähnlich
+ac2	to be willing to do sth	gewillt sein, etw. zu tun; bereit sein, etw. zu tun	be willing	bereit sein; gewillt sein
+ac2	fiddle	Geige
+ac2	upon	auf
+ac2	stump	Stumpf; Strunk
+ac2	sin	Sünde
+ac2	bow	Bogen
+ac2	fingertip	Fingerspitze
+ac2	string	Saite
+ac2	hiss	Zischen; Rauschen
+ac2	to bow	beugen; verbeugen		sich verbeugen
+ac2	to beat	schlagen; besiegen
+# Focus 3, pp. 172–174
+focus3	sugarcane	Zuckerrohr
+focus3	to thrive	florieren; gedeihen; blühen
+focus3	to enslave	versklaven
+focus3	to question	fragen; hinterfragen; in Frage stellen
+focus3	theory	Theorie
+focus3	inferior	unterlegen; minderwertig
+focus3	raid	Angriff; Überfall
+focus3	cargo	Ladung; Fracht	cargoes
+focus3	passage	Überfahrt; Passage
+focus3	calculation	Berechnung; Kalkulation
+focus3	proper	richtig; ordentlich; angemessen
+focus3	beating	Prügel
+focus3	voyage	Fahrt; Reise
+focus3	demand	Bedarf; Nachfrage
+focus3	to ban	verbannen; verbieten; ausschließen
+focus3	account	Erzählung
+focus3	brand	Brandmal; Brandzeichen
+focus3	initial	Initiale; Anfangsbuchstabe
+focus3	to bear	tragen; ertragen
+focus3	barely	kaum
+focus3	to be attached to	hängen an	be attached to
+focus3	cornmeal	Maismehl
+focus3	dawn	Morgendämmerung; Morgengrauen
+focus3	dusk	Abenddämmerung; Sonnenuntergang
+focus3	to process	verarbeiten; aufbereiten
+focus3	to tend to sb / sth	sich um jdn. / etw. kümmern	tend to	sich um jemanden kümmern; sich um etwas kümmern; sich kümmern um
+focus3	to boil	kochen; sieden
+focus3	sticky	klebrig
+focus3	overseer	Aufseher / Aufseherin; Vorarbeiter / Vorarbeiterin
+focus3	whip	Peitsche
+focus3	club	Schlagstock; Keule; Knüppel
+focus3	poker	Schürhaken
+focus3	Quaker	Quäker / Quäkerin (Mitglied einer bestimmten christlichen Glaubensgemeinschaft)		Quäker; Quäkerin
+focus3	to preach	predigen
+focus3	approach	Herangehensweise; Vorgehensweise; Ansatz; Annäherung
+focus3	equality	Gleichberechtigung
+focus3	playground	Schulhof; Pausenhof; Spielplatz
+focus3	secession	Abspaltung; Sezession
+focus3	to withdraw	(sich) zurückziehen
+focus3	to split off	sich abtrennen; sich abspalten
+focus3	rival	Rivale / Rivalin; Konkurrent / Konkurrentin
+focus3	to rape	vergewaltigen
+focus3	to enforce	durchsetzen
+focus3	shall	sollen
+focus3	potential	Potenzial
+focus3	knee	Knie
+focus3	intention	Absicht; Intention
+# Slavery word box, p. 173 (printed glosses; + = German added)
+slavery	to trade in sth for sth	etw. in Zahlung geben	trade in	in Zahlung geben
+slavery	to gather / to amass	anhäufen	amass wealth; amass power
+slavery	auction	Auktion; Versteigerung				+
+slavery	inhuman	unmenschlich				+
+slavery	atrocities	Gräueltaten	atrocity	Gräueltat
+slavery	to shackle	(mit Ketten) fesseln
+slavery	superior	überlegen; höherwertig				+
+slavery	abolitionist	Gegner / Gegnerin der Sklaverei; Abolitionist / Abolitionistin				+
+slavery	uprising	Aufstand; Erhebung	revolt			+
+slavery	fugitive / runaway	flüchtig
+slavery	to free / to enfranchise	(Sklaven) freilassen
+slavery	freedman / freedwoman (AE)	freigelassener Sklave / freigelassene Sklavin	freedman; freedwoman
+# Unit 2 Black in America, pp. 174–175
+u2intro	memorial	Denkmal; Gedenkstätte; Denkschrift
+u2intro	Hispanic	lateinamerikanisch; Latino / Latina; Hispano-Amerikaner / Hispano-Amerikanerin
+u2intro	to measure	messen; abmessen
+u2intro	probability	Wahrscheinlichkeit
+u2intro	random	zufällig; wahllos
+u2intro	composition	Zusammensetzung
+u2intro	sensitivity	Empfindsamkeit; Sensibilität
+u2intro	to coin	prägen (einen Begriff / eine Münze)
+u2intro	to differentiate	unterscheiden
+u2intro	finding	Ergebnis
+u2intro	repercussion	Auswirkung
+minorities	justice system	Justizsystem
+minorities	disproportionately	unverhältnismäßig				+
+minorities	discrimination	Diskriminierung				+
+u2a	fictitious	fiktiv; erfunden; erdichtet
+u2a	predominantly	überwiegend
+u2a	posh	vornehm; piekfein
+u2a	accidentally	versehentlich; aus Versehen
+u2a	to slip	schlüpfen; gleiten (lassen)
+u2a	ironic	ironisch
+u2a	by default	automatisch; standardmäßig; voreingestellt
+u2a	familiar	vertraut; bekannt
+u2a	to giggle	kichern; lachen
+u2a	to swear	schwören
+u2a	soap	Seife
+u2a	powder	Puder; Pulver
+u2a	to look a mess	ungepflegt aussehen
+u2a	cancer	Krebs (Krankheit)
+u2a	damn	verdammt
+u2a	to yell	brüllen; laut schreien
+u2a	apart	auseinander; getrennt
+u2a	to mumble	murmeln; nuscheln
