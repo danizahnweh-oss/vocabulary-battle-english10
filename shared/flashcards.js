@@ -12,7 +12,7 @@ function startFlashcards(words,mandatory=false,options={}){
  const firstTarget=setup.direction==='en-de'?'de':'en';
  const first=[...errors,...fresh].map((word,i)=>({word,target:setup.direction==='mixed'?(i%2?'de':'en'):firstTarget}));
  const second=first.filter(c=>mandatory||options.twice||pendingMistakes.has(c.word.id)).map(c=>({word:c.word,target:setup.direction==='mixed'?(c.target==='en'?'de':'en'):c.target}));
- cardSession={queue:[...first,...second],total:first.length+second.length,completed:0,mandatory,onComplete:options.onComplete,onExit:options.onExit,revealed:false,phase:'recall'};
+ cardSession={queue:[...first,...second],total:first.length+second.length,completed:0,mandatory,onComplete:options.onComplete,onMiss:options.onMiss,onExit:options.onExit,revealed:false,phase:'recall'};
  if(game)game.phase='cards';$('#word-list').disabled=true;renderFlashcard();
 }
 function renderFlashcard(){
@@ -35,7 +35,7 @@ function renderFlashcard(){
   const correct=answerVariants(c.word,c.target).includes(normalise(value));session.phase='feedback';
   $('#card-answer').disabled=true;$('#card-form button').disabled=true;$('#card-flip').disabled=true;
   session.queue.shift();if(correct){session.completed++;if(!session.queue.some(x=>x.word.id===c.word.id)){pendingMistakes.delete(c.word.id);saveMistakes();}}
-  else{rememberMistakes([c.word]);session.queue.push(c);if(!session.queue.some(x=>x!==c&&x.word.id===c.word.id)){session.queue.push({word:c.word,target:setup.direction==='mixed'?(c.target==='en'?'de':'en'):c.target});session.total++;}}
+  else{rememberMistakes([c.word]);session.onMiss?.(c.word);session.queue.push(c);if(!session.queue.some(x=>x!==c&&x.word.id===c.word.id)){session.queue.push({word:c.word,target:setup.direction==='mixed'?(c.target==='en'?'de':'en'):c.target});session.total++;}}
   $('#card-feedback').innerHTML=`<div class="feedback ${correct?'':'fail'}"><div><h2>${correct?'Correct recall!':'Keep practising this word.'}</h2><p><span lang="en">${escapeHTML(c.word.en)}</span> = <span lang="de">${escapeHTML(c.word.de)}</span></p><p class="hint">${correct?session.onComplete?'Correct recall recorded. Continuing automatically.':'Your progress is saved. Continuing automatically.':'This card will return. You need two correct recalls to master it.'}</p></div><button class="primary" id="next-card">${session.queue.length?'Next card':session.mandatory?'Unlock results':'Finish practice'}</button></div>`;
   const advance=()=>{if(cardSession!==session||session.phase!=='feedback')return;cancelAutoAdvance();session.phase='advancing';renderFlashcard();};
   $('#next-card').onclick=advance;if(correct)scheduleAutoAdvance(advance);$('#next-card').focus({preventScroll:true});
