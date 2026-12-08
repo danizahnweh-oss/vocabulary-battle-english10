@@ -43,10 +43,18 @@ function startLearning(words=selectedWords(),review=false){
 }
 function nextLearningBlock(){
  const s=learningSession,next=pickLearningBlock(s);
- s.block=next.words;s.blockType=next.type;s.missed=new Set();s.index=0;s.phase='discover';
+ s.block=next.words;s.blockType=next.type;s.missed=new Set();s.known=[];s.index=0;s.phase='discover';
  if(!s.block.length){renderLearningComplete();return;}
  // Due words are tested straight away; showing them first would give the answer away.
  if(s.blockType==='review'){s.phase='recognise';renderLearningQuiz();}else renderLearningWord();
+}
+function markWordKnown(){
+ // A word marked as known skips this pack and is checked in tomorrow's review (box 2).
+ const s=learningSession,w=s.block[s.index];window.speechSynthesis?.cancel();
+ wordBoxes[w.id]={box:2,due:dueDate(2)};learnedWords.add(w.id);s.reviewed.add(w.id);pendingMistakes.delete(w.id);saveMistakes();saveLearning();
+ s.known.push(w);s.block.splice(s.index,1);announce(`${w.en} moved to box 2. It comes back for a check in 1 day.`);
+ if(!s.block.length){nextLearningBlock();return;}
+ if(s.index<s.block.length)renderLearningWord();else{s.index=0;s.phase='recognise';renderLearningQuiz();}
 }
 function skipLearningBlock(){
  const s=learningSession;cancelAutoAdvance();window.speechSynthesis?.cancel();
@@ -62,7 +70,8 @@ function bindLearningExit(){
 function renderLearningWord(){
  const s=learningSession,w=s.block[s.index];s.phase='discover';
  main.innerHTML=learningFrame(0);bindLearningExit();
- $('#learn-arena').innerHTML=`<p class="hint">Word ${s.index+1} of ${s.block.length} · Read both meanings before practising.</p><h1 class="learn-heading">Meet your words.</h1><div class="learn-word"><div><span class="hint">English</span><h2 lang="en">${escapeHTML(w.en)}</h2></div><div><span class="hint">German</span><p lang="de">${escapeHTML(w.de)}</p></div></div>${w.note?`<p class="learn-note" lang="en">${escapeHTML(w.note)}</p>`:''}<div class="actions">${'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window?'<button class="secondary" id="learn-listen">Listen in English</button>':''}<button class="quiet" id="learn-previous" ${s.index===0?'disabled':''}>Previous word</button><button class="primary" id="learn-next">${s.index+1===s.block.length?'Practise these words':'Next word'}</button></div><div class="actions learn-skip-row"><button class="quiet" id="learn-skip">Skip to the next words</button></div><p class="hint">No timer. Read the words aloud or make your own sentence.</p>`;
+ $('#learn-arena').innerHTML=`<p class="hint">Word ${s.index+1} of ${s.block.length} · Read both meanings before practising.</p><h1 class="learn-heading">Meet your words.</h1><div class="learn-word"><div><span class="hint">English</span><h2 lang="en">${escapeHTML(w.en)}</h2></div><div><span class="hint">German</span><p lang="de">${escapeHTML(w.de)}</p></div></div>${w.note?`<p class="learn-note" lang="en">${escapeHTML(w.note)}</p>`:''}<div class="actions">${'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window?'<button class="secondary" id="learn-listen">Listen in English</button>':''}<button class="quiet" id="learn-previous" ${s.index===0?'disabled':''}>Previous word</button><button class="primary" id="learn-next">${s.index+1===s.block.length?'Practise these words':'Next word'}</button></div><div class="actions learn-skip-row"><button class="secondary" id="learn-known">I already know this word</button><button class="quiet" id="learn-skip">Skip to the next words</button></div><p class="hint">No timer. Read the words aloud or make your own sentence. Words you already know go to box 2 and come back tomorrow for a quick check.</p>`;
+ $('#learn-known').onclick=markWordKnown;
  $('#learn-skip').onclick=skipLearningBlock;
  $('#learn-previous').onclick=()=>{window.speechSynthesis?.cancel();s.index--;renderLearningWord();};
  $('#learn-next').onclick=()=>{window.speechSynthesis?.cancel();if(++s.index<s.block.length)renderLearningWord();else{s.index=0;s.phase='recognise';renderLearningQuiz();}};
@@ -99,7 +108,7 @@ function completeLearningBlock(){
  saveLearning();s.phase='complete';cardSession=null;
  main.innerHTML=learningFrame(2);bindLearningExit();
  const next=pickLearningBlock(s),label=!next.words.length?'Finish learning unit':next.type==='review'?`Review ${next.words.length} card box ${next.words.length===1?'word':'words'}`:next.words.length===1?'Learn the next word':`Learn the next ${next.words.length} words`;
- $('#learn-arena').innerHTML=`<h1 class="learn-heading">${s.block.length} ${s.block.length===1?'word':'words'} ${s.blockType==='review'?'reviewed':'learned'}.</h1><p>You recognised the meanings and recalled every word twice. Your card box is saved on this device.</p><div class="learn-recap">${s.block.map(w=>{const box=boxOf(w),missed=s.missed.has(w.id);return `<div class="review-row"><span lang="en">${escapeHTML(w.en)}</span><span lang="de">${escapeHTML(w.de)}</span><span class="box-tag ${missed?'box-down':''}">${missed?'↺':'↑'} Box ${box} · ${boxReturn(box)}</span></div>`;}).join('')}</div><div class="actions"><button class="primary" id="learn-block-next">${label}</button><button class="secondary" id="learn-play">Play with these words</button></div>`;
+ $('#learn-arena').innerHTML=`<h1 class="learn-heading">${s.block.length} ${s.block.length===1?'word':'words'} ${s.blockType==='review'?'reviewed':'learned'}.</h1><p>You recognised the meanings and recalled every word twice. Your card box is saved on this device.</p><div class="learn-recap">${s.block.map(w=>{const box=boxOf(w),missed=s.missed.has(w.id);return `<div class="review-row"><span lang="en">${escapeHTML(w.en)}</span><span lang="de">${escapeHTML(w.de)}</span><span class="box-tag ${missed?'box-down':''}">${missed?'↺':'↑'} Box ${box} · ${boxReturn(box)}</span></div>`;}).join('')}${s.known.map(w=>`<div class="review-row"><span lang="en">${escapeHTML(w.en)}</span><span lang="de">${escapeHTML(w.de)}</span><span class="box-tag">✓ Already known · Box 2 · ${boxReturn(2)}</span></div>`).join('')}</div><div class="actions"><button class="primary" id="learn-block-next">${label}</button><button class="secondary" id="learn-play">Play with these words</button></div>`;
  $('#learn-block-next').onclick=nextLearningBlock;
  $('#learn-play').onclick=()=>playLearnedWords(s.block);
  focusHeading();
